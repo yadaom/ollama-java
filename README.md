@@ -37,6 +37,13 @@ quarkus.langchain4j.chat-model.provider=ollama
 quarkus.langchain4j.ollama.embedding-model.model-name=snowflake-arctic-embed:latest
 ```
 
+Codebase:  
+1. `src/main/java/om/ollama/java/AIServiceAPIs.java` - All the 3 APIs are present in this file.
+2. `src/main/java/om/ollama/java/PoetService.java` - PoetService
+3. `src/main/java/om/ollama/java/CoordinatesFetcher.java` - Responsible for fetching Coordinates from geocode.maps.co
+4. `src/main/java/om/ollama/java/WeatherService.java` - WeatherService only added for fetching coordinates. Later on will add weather tool.
+5. `src/main/java/om/ollama/java/SummarizationService.java` - Summarization Service.
+
 ------  
 
 ## Running the application in dev mode
