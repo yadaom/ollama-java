@@ -1,8 +1,42 @@
 # ollama-java
 
-This project uses Quarkus, the Supersonic Subatomic Java Framework.
+* Repository to test the calling of Ollama local models, tooling and summarization.
+* I created this to learn the capalibities and test the invocations from Java.
+* Used Quarkus Lang4J and Ollama extension for the same.
+* After this integration, realized that, integrating with LLMs is easy and anyone can do it.
 
-If you want to learn more about Quarkus, please visit its website: <https://quarkus.io/>.
+As of now, exposed 3 APIs:  
+
+1. `/ai-services/poet` - Using llama models to return poetry.  
+2. `/ai-services/cooridnates` - Using llama model tooling capabilties to call the external API and fetch city Longitude and Latitude coodinates. To use this, you need API from: "https://geocode.maps.co/"  
+3. `/ai-services/summarize` - Send a paragraph to the API and summarize it nicely.  
+4. Visit: https://ziti4mt8z2.apidog.io  to view the APIs. If you run the project locally, you can use APIDog APIS to connect and test.  
+
+
+Configuring the project:  
+
+1. I used Quarkus and Java 25 to setup and run the project. I suppost it should work with Java 21 too.
+2. Goto the code and find: `application.properties`. Update the values, for details see below.
+3. Run command: "./gradlew build" to build the project.
+4. Run command: "./gradlew quarkusDev" to start the project.
+5. Make sure your local ollama app is installed and running.
+
+------  
+**application.properties** structure:  
+```properties
+# Add your https://geocode.maps.co/, it's free you can use it.
+geocode_maps_api_key=XXXX
+# Chat model. 
+quarkus.langchain4j.ollama.chat-model.model-name=llama3.1
+
+#quarkus.langchain4j.ollama.chat-model.temperature=0
+quarkus.langchain4j.timeout=60s
+quarkus.langchain4j.chat-model.provider=ollama
+# Embedding model
+quarkus.langchain4j.ollama.embedding-model.model-name=snowflake-arctic-embed:latest
+```
+
+------  
 
 ## Running the application in dev mode
 
