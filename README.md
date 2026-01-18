@@ -22,6 +22,7 @@ Configuring the project:
 5. Make sure your local ollama app is installed and running.
 
 ------  
+
 **application.properties** structure:  
 ```properties
 # Add your https://geocode.maps.co/, it's free you can use it.
