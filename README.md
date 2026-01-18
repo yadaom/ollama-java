@@ -8,9 +8,9 @@
 As of now, exposed 3 APIs:  
 
 1. `/ai-services/poet` - Using llama models to return poetry.  
-2. `/ai-services/cooridnates` - Using llama model tooling capabilties to call the external API and fetch city Longitude and Latitude coodinates. To use this, you need API from: "https://geocode.maps.co/"  
+2. `/ai-services/cooridnates` - Using llama model tooling capabilties to call the external API and fetch city Longitude and Latitude coodinates. To use this, you need API key from: "https://geocode.maps.co/"  
 3. `/ai-services/summarize` - Send a paragraph to the API and summarize it nicely.  
-4. Visit: https://ziti4mt8z2.apidog.io  to view the APIs. If you run the project locally, you can use APIDog APIS to connect and test.  
+4. Visit: https://ziti4mt8z2.apidog.io  to view the APIs. If you run the project locally, you can use APIDog APIs to connect and test.  
 
 
 Configuring the project:  
