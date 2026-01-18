@@ -9,6 +9,10 @@ repositories {
 }
 
 dependencies {
+    implementation 'io.quarkiverse.langchain4j:quarkus-langchain4j-ollama'
+    implementation 'io.quarkiverse.langchain4j:quarkus-langchain4j-openai'
+    implementation 'org.json:json:20251224'
+    implementation enforcedPlatform("${quarkusPlatformGroupId}:quarkus-langchain4j-bom:${quarkusPlatformVersion}")
     implementation enforcedPlatform("${quarkusPlatformGroupId}:${quarkusPlatformArtifactId}:${quarkusPlatformVersion}")
     implementation 'io.quarkus:quarkus-arc'
     implementation 'io.quarkus:quarkus-rest'

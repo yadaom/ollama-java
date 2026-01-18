@@ -60,3 +60,8 @@ If you want to learn more about building native executables, please consult <htt
 Easily start your REST Web Services
 
 [Related guide section...](https://quarkus.io/guides/getting-started-reactive#reactive-jax-rs-resources)
+
+
+# Ollama + Java
+
+1. ./gradlew addExtension --extensions="io.quarkiverse.langchain4j:quarkus-langchain4j-ollama"

@@ -1,8 +1,8 @@
-package org.acme;
+package om.ollama.java;
 
 import io.quarkus.test.junit.QuarkusIntegrationTest;
 
 @QuarkusIntegrationTest
-class GreetingResourceIT extends GreetingResourceTest {
+class AIServiceAPIsIT extends AIServiceAPIsTest {
     // Execute the same tests but in packaged mode.
 }
